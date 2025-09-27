@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marco Restaurant</title>
+    <link rel="stylesheet" href="Home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Pacifico&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <nav  id="nav">
+                    <ul class="sidebar" id="sidebar">
+             <li onclick="hideSideBar()">
+        <a href="#">
+          <!-- Close (X) icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f">
+            <path d="m256-200-56-56 224-224-224-224 56-56 
+                     224 224 224-224 56 56-224 224 
+                     224 224-56 56-224-224-224 224Z"/>
+          </svg>
+        </a>
+      </li>
+            <li><a href="#first">Home</a></li>
+            <li><a href="carts.html">About</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="signin.html">Contact</a></li>
+            <li onclick="darkmode()" id="sideball"><img src="https://img.icons8.com/?size=100&id=GIywaBFJCJiI&format=png&color=FA5252" alt="sun icon" width="40rem" class="ball"></li>
+        </ul>
+
+
+        <ul class="nav-links" id="nav-links">
+            <li><img src="https://preview.colorlib.com/theme/marco/img/logo.png.webp" alt="the logo" width="50rem" ></li>
+            <li class="hideOnMobile"><a href="#first">Home</a></li>
+            <li class="hideOnMobile"><a href="carts.html">About</a></li>
+            <li class="hideOnMobile"><a href="Menu.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Gallery.html">Gallery</a></li>
+            <li class="hideOnMobile"><a href="#">Blogs</a></li>
+            <li class="hideOnMobile"><a href="signin.html">Contact</a></li>
+            <li class="hideOnMobile" id="ball" onclick="darkmode()"><img src="https://img.icons8.com/?size=100&id=GIywaBFJCJiI&format=png&color=FA5252" alt="sun icon" width="40rem" class="ball"></li>
+            <li onclick="ShowSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+
+
+
+    <section class="first col-12 col-md-12 col-sm-12" id="first">
+        <div class="main col-5 col-md-6 col-sm-10">
+            <p class="col-12 col-md-12 col-sm-12">Wide Options of Choice</p>
+            <h1 class="col-12 col-md-12 col-sm-12">Delicious Recipes</h1>
+            <p class="col-12 col-md-12 col-sm-12">“From wholesome breakfasts to indulgent desserts, our recipes are crafted to bring flavor and balance to your table.”
+            </p>
+            <a href="secMenu.html" style="all: unset;" >
+                <button class="check col-sm-9">Check Our Menu</button>
+            </a>
+        </div>
+    </section>
+
+
+
+    <section id="about" class="about-section col-12 col-md-12 col-sm-12">
+        <div class="about-content col-4 col-md-6 col-sm-10">
+            <h2 class="col-12 col-md-12 col-sm-12">About Our Story</h2>
+            <p class="col-12 col-md-12 col-sm-12">
+                We started with a simple dream: to create a place where friends and families can come together, share meals, and make memories. Every dish we serve is prepared with care, using fresh ingredients and recipes that bring comfort and joy to the table.
+            </p>
+            <a href="secMenu.html" style="all: unset;">
+            <button class="check col-sm-9">VIEW ALL MENU</button>
+            </a>
+        </div>
+        <div class="about-image">
+            <img src="https://preview.colorlib.com/theme/marco/img/about-img.jpg.webp" alt="Solar System" />
+        </div>
+    </section>
+
+
+
+    <section id="menu-section" class="menu-section col-12 col-md-12 col-sm-12">
+        <h2 class="col-11 col-md-11 col-sm-11">What we serve as coffee</h2>
+        <p class="col-11 col-md-11 col-sm-10">Perfect coffee for every mood and moment.</p>
+        <div class="tabs col-9 col-md-9 col-sm-9">
+            <div class="tab active" id="tab1">Cappuccion</div>
+            <div class="tab" id="tab2">Americano</div>
+            <div class="tab" id="tab3">Macchiato</div>
+            <div class="tab" id="tab4">Mocha</div>
+            <div class="tab" id="tab5">Piccolo Latte</div>
+            <div class="tab" id="tab6">Ristretto</div>
+        </div>
+        <div class="Menu-Container col-9 col-md-9 col-sm-9">
+            <div id="menu" class="col-6 col-md-12 col-sm-12"></div>
+        </div>
+    </section>
+
+
+
+
+    <section class="developer-section">
+        <div class="developer-container">
+            <div class="developer active">
+                <img src="data:image/jpeg;base64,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"
+                    alt="User" class="profile-pic">
+                <h3>Nada Salah</h3>
+                <div class="stars">★★★★★</div>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="developer">
+                <img src="data:image/jpeg;base64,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"
+                    alt="User" class="profile-pic">
+                <h3>Eman Atia</h3>
+                <div class="stars">★★★★★</div>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="developer">
+                <img src="data:image/jpeg;base64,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"
+                    alt="User" class="profile-pic">
+                <h3>Shady Ameer</h3>
+                <div class="stars">★★★★★</div>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="developer">
+                <img src="data:image/jpeg;base64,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"
+                    alt="User" class="profile-pic">
+                <h3>Omer Hesham</h3>
+                <div class="stars">★★★★★</div>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="developer">
+                <img src="data:image/jpeg;base64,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"
+                    alt="User" class="profile-pic">
+                <h3>Mohaned</h3>
+                <div class="stars">★★★★★</div>
+                <p>Frontend Developer</p>
+            </div>
+        </div>
+
+
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+
+
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2>Your opinion is important to us</h2>
+    <p class="lead">Say hello — we’d love to hear from you.</p>
+
+    <div class="contact-grid">
+      <!-- Form -->
+      <form id="contactForm">
+        <input id="name" class="field" type="text" placeholder="Your name" required
+        pattern="[A-Za-z\s]+" title="Name must contain letters only">
+        <small class="error" id="nameError"></small>
+
+
+        <textarea id="message" class="field" placeholder="Your message" required></textarea>
+        <small class="error" id="messageError"></small>
+
+        <button class="btn btn-cta" type="submit">Send message</button>
+      </form>
+
+      <!-- Channels -->
+      <div class="card">
+        <h3>Our channels</h3>
+        <p style="color:#666;margin:.5rem 0 1rem">Follow updates, freebies, and events.</p>
+        <a href="https://x.com/rb_magazine">Twitter / X</a>
+        <a href="https://www.instagram.com/restaurants/?hl=ar">Instagram</a>
+        <a href="https://www.youtube.com/oddlysatisfyingthings">YouTube</a>
+        <hr style="border:none;border-top:1px dashed #ccc;margin:16px 0">
+        <div style="color:#555">📍 Cairo, Egypt — Remote first</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <div id="opinion">
+
+    </div>
+
+
+<!-- Footer -->
+<footer>
+  <div class="container foot-row">
+    <div>&copy; 2025 Your Company. All rights reserved.</div>
+    <div class="foot-links">
+      <a href="#">FAQ</a>
+      <a href="#">News</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+
+
+  
+    <script src="Home.js"></script>
+
+</body>
+
+</html>

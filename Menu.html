@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marco Menu</title>
+    <link rel="stylesheet" href="Menu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Pacifico&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav  id="nav">
+                    <ul class="sidebar" id="sidebar">
+             <li onclick="hideSideBar()">
+        <a href="#">
+          <!-- Close (X) icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f">
+            <path d="m256-200-56-56 224-224-224-224 56-56 
+                     224 224 224-224 56 56-224 224 
+                     224 224-56 56-224-224-224 224Z"/>
+          </svg>
+        </a>
+      </li>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="carts.html">About</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="signin.html">Contact</a></li>
+            <li onclick="darkmode()" id="sideball"><img src="https://img.icons8.com/?size=100&id=GIywaBFJCJiI&format=png&color=FA5252" alt="sun icon" width="40rem" class="ball"></li>
+        </ul>
+
+
+        <ul class="nav-links" id="nav-links">
+            <li><img src="https://preview.colorlib.com/theme/marco/img/logo.png.webp" alt="the logo" width="50rem" ></li>
+            <li class="hideOnMobile"><a href="Home.html">Home</a></li>
+            <li class="hideOnMobile"><a href="carts.html">About</a></li>
+            <li class="hideOnMobile"><a href="Menu.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="Gallery.html">Gallery</a></li>
+            <li class="hideOnMobile"><a href="#">Blogs</a></li>
+            <li class="hideOnMobile"><a href="signin.html">Contact</a></li>
+            <li class="hideOnMobile" id="ball" onclick="darkmode()"><img src="https://img.icons8.com/?size=100&id=GIywaBFJCJiI&format=png&color=FA5252" alt="sun icon" width="40rem" class="ball"></li>
+            <li onclick="ShowSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+
+
+
+    <section id="about" class="about-section col-12 col-md-12 col-sm-12">
+        <div class="recipe active">
+            <div class="about-content col-4 col-md-10 col-sm-10">
+                <p class="special col-12 col-md-12 col-sm-12">Our special dishes</p>
+                <h2 class="col-12 col-md-12 col-sm-12">fried chicken with a special souce</h2>
+                <p class="col-12 col-md-12 col-sm-12">
+                    Crispy, golden fried chicken served with our signature special sauce that adds the perfect balance
+                    of savory and tangy flavors for a mouthwatering experience.
+                </p>
+                <a href="#Res-Menu">
+                    <button class="check">VIEW ALL MENU</button>
+                </a>
+            </div>
+            <div class="about-image col-4">
+                <img src="https://pinchofyum.com/wp-content/uploads/Marry-Me-Chicken-6-Square.jpg" alt="Dish" />
+            </div>
+        </div>
+
+        <div class="recipe">
+            <div class="about-content col-md-10 col-sm-10">
+                <p class="special col-12 col-md-12 col-sm-12">Our special dishes</p>
+                <h2 class="col-12 col-md-12 col-sm-12">Spaghetti with Cheese</h2>
+                <p class="col-12 col-md-12 col-sm-12">
+                    A delicious mix of pasta and cheese baked perfectly for food lovers.
+                </p>
+                <a href="#Res-Menu">
+                    <button class="check">VIEW ALL MENU</button>
+                </a>
+            </div>
+            <div class="about-image col-4">
+                <div class="col-11 col-md-12 col-sm-12">
+                    <img src="https://pinchofyum.com/wp-content/uploads/Marry-Me-Chicken-6-Square.jpg" alt="Dish" />
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe">
+            <div class="about-content col-md-10 col-sm-10">
+                <p class="special col-12 col-md-12 col-sm-12">Our special dishes</p>
+                <h2 class="col-12 col-md-12 col-sm-12">Grilled Beef Steak</h2>
+                <p class="col-12 col-md-12 col-sm-12">
+                    Tender beef steak grilled with herbs and spices for meat lovers.
+                </p>
+                <a href="#Res-Menu">
+                    <button class="check">VIEW ALL MENU</button>
+                </a>
+            </div>
+            <div class="about-image col-5">
+                <img src="https://pinchofyum.com/wp-content/uploads/Marry-Me-Chicken-6-Square.jpg" alt="Dish" />
+            </div>
+        </div>
+
+        <div class="recipe">
+            <div class="about-content col-md-10 col-sm-10">
+                <p class="special col-12 col-md-12 col-sm-12">Our special dishes</p>
+                <h2 class="col-12 col-md-12 col-sm-12">Fresh Veggie Salad</h2>
+                <p class="col-12 col-md-12 col-sm-12">
+                    Healthy salad with fresh veggies and olive oil dressing.
+                </p>
+                <a href="#Res-Menu">
+                    <button class="check">VIEW ALL MENU</button>
+                </a>
+            </div>
+            <div class="about-image col-5">
+                <img src="https://pinchofyum.com/wp-content/uploads/Marry-Me-Chicken-6-Square.jpg" alt="Dish" />
+            </div>
+        </div>
+
+        <!-- dots -->
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+
+
+    <section id="Res-Menu" class="col-12 col-md-12 col-sm-12">
+        <h2 class="categories col-9 col-md-11 col-sm-11">Our Categories :</h2>
+        <div class="Res-Menu">
+            <button id="BurgerBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=99341&format=png" />Burger</button>
+
+            <button id="PizzaBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=7DNAxn61w5zi&format=png" />Pizza</button>
+            <button id="SoupBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=O0Jc666h5ZAI&format=png" />Soup</button>
+            <button id="ChickenBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=bt0ZY27CXJvh&format=png" />Chicken</button>
+            <button id="SeafoodBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=97423&format=png" />Seafood</button>
+            <button id="MeatBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=oyO1C8VKcdC8&format=png" />Meat</button>
+            <button id="SaladBtn" class="MenuBtn">
+                <img src="https://img.icons8.com/?size=160&id=N4DcCRAW6uww&format=png" />Salad</button>
+        </div>
+    </section>
+
+
+
+    <section id="BreakfastSection">
+        <div id="Burger">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Classic Beef Burger</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <!-- <div class="controls"> -->
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+                <!-- </div> -->
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Cheeseburger Deluxe</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Chicken Burger</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Veggie Burger</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">BBQ Bacon Burger</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.ZTfLJ-Jm4X4b5ejJlWMwxAAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Mushroom Swiss Burger</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="BreakfastSection">
+        <div id="Pizza">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Margherita Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Pepperoni Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">BBQ Chicken Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Veggie Supreme Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Hawaiian Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-photo/delicious-pizza-white-background_398492-11082.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Four Cheese Pizza</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+    <section id="BreakfastSection">
+        <div id="Soup">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Tomato Basil Soup</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Chicken Noodle Soup</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Mushroom Cream Soup</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Lentil Soup</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Minestrone Soup</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://www.bing.com/th/id/OIP.8V9FmT8EnJGYkIkBGlPuLAHaE8?w=272&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Seafood Chowder</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="BreakfastSection">
+        <div id="Chicken">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Grilled Chicken Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Fried Chicken Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Chicken Alfredo Pasta</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Chicken Curry Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">BBQ Chicken Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://www.wellplated.com/wp-content/uploads/2020/06/Best-Grilled-Chicken-Tenders.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Chicken Shawarma Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="BreakfastSection">
+        <div id="Seafood">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Grilled Salmon Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Shrimp Scampi</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Fish and Chips</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Seafood Paella</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Garlic Butter Lobster Tail</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img
+                    src="https://th.bing.com/th/id/OIP.nCrMWXwrfRlruEjnd_UuXQHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Seafood Chowder</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="BreakfastSection">
+        <div id="Meat">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Grilled Steak Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Beef Stroganoff</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Lamb Chops Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Beef Burger Steak</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Roast Beef Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/10/db/34/ed/killarney-oaks-hotel.jpg">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Shish Kebab Plate</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="BreakfastSection">
+        <div id="Salad">
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Caesar Salad</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Greek Salad</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Caprese Salad</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Quinoa Salad</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Cobb Salad</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+
+            <div class="BreakfastCard col-3 col-md-5 col-sm-10">
+                <img src="https://img.freepik.com/premium-psd/nutrientrich-veggie-bowl-png_68880-19241.jpg?w=2000">
+                <div class="BreakfastTitle">
+                    <h5 class="food" style="text-align: center;">Tabbouleh</h5>
+                    <div class="nutrition-info">
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">420</div>
+                            <div class="nutrition-label">Calories</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">32g</div>
+                            <div class="nutrition-label">Protein</div>
+                        </div>
+                        <div class="nutrition-item">
+                            <div class="nutrition-value">18g</div>
+                            <div class="nutrition-label">Carbs</div>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <button class="AddBtn">Add to cart</button>
+                        <p class="pay">$30</p>
+                    </div>
+                </div>
+                <button type="button" class="minus">−</button>
+                <button type="button" class="plus">+</button>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <div id="Your-cart">
+        <div id="CartItem-Header">
+            <h3>🛒 Cart</h3>
+            <h2 id="Total">Total: 0$</h2>
+        </div>
+        <div id="cart">
+
+        </div>
+    </div>
+
+
+
+
+    <footer class="col-12 col-md-12 col-sm-12">
+        <div class="footer-content">
+            <div class="footer-logo"><img src="https://preview.colorlib.com/theme/marco/img/logo.png.webp""  /></div>
+            <ul class=" footer-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Home.html">About</a></li>
+                <li><a href="Menu.html">Menu</a></li>
+                <li><a href="Gallery.html">Gallary</a></li>
+                <li><a href="signin.html">Contact</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/groups/748711238658025/"><img
+                            src="https://img.icons8.com/color/48/000000/facebook-new.png" alt="Facebook"></a>
+                    <a href="https://x.com/rb_magazine"><img src="https://img.icons8.com/color/48/000000/twitter.png"
+                            alt="Twitter"></a>
+                    <a href="https://www.instagram.com/restaurants/?hl=ar"><img
+                            src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram"></a>
+                </div>
+                <p class="footer-text">© 2025 Marco restaurant. All rights reserved.</p>
+            </div>
+    </footer>
+
+
+    <script src="Menu.js"></script>
+</body>
+
+</html>
